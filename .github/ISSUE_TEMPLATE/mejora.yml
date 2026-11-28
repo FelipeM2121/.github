@@ -1,0 +1,26 @@
+name: ✨ Propuesta de mejora
+description: Una idea o funcionalidad nueva
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: ¿Qué problema resuelve?
+      placeholder: Hoy hay que exportar a Excel para ver el avance por piso.
+    validations:
+      required: true
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: Propuesta
+      description: Cómo te imaginas la solución.
+    validations:
+      required: true
+  - type: dropdown
+    id: prioridad
+    attributes:
+      label: Prioridad
+      options:
+        - Alta (bloquea el trabajo)
+        - Media
+        - Baja (sería bueno tenerlo)
